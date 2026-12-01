@@ -19,7 +19,7 @@ sudo apt install build-essential cmake qt6-base-dev git -y
 ## Сборка и запуск
 
 ```bash
-git clone ССЫЛКА_НА_ТВОЙ_REPOSITORY
+git clone https://github.com/USERNAME/GITES_TRANSFER.git
 cd GITES_TRANSFER
 cmake -S . -B build
 cmake --build build
